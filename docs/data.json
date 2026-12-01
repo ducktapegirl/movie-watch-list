@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 12:39 UTC",
+  "updated_at": "2026-12-01 22:10 UTC",
   "movies": [
     {
       "title": "Jurassic World",
@@ -92,11 +92,25 @@
           "note": "rent/buy"
         },
         {
+          "id": 207,
+          "name": "The Roku Channel",
+          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "priority": 35,
+          "note": null
+        },
+        {
           "id": 7,
           "name": "Fandango At Home",
           "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "priority": 43,
           "note": "rent/buy"
+        },
+        {
+          "id": 538,
+          "name": "Plex",
+          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "priority": 130,
+          "note": null
         }
       ],
       "runtime": 130,
@@ -491,13 +505,6 @@
           "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "priority": 43,
           "note": "rent/buy"
-        },
-        {
-          "id": 300,
-          "name": "Pluto TV",
-          "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
-          "priority": 78,
-          "note": null
         },
         {
           "id": 538,
@@ -1180,13 +1187,6 @@
           "note": "rent/buy"
         },
         {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "priority": 14,
-          "note": null
-        },
-        {
           "id": 3,
           "name": "Google Play Movies",
           "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
@@ -1345,13 +1345,6 @@
           "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
           "priority": 13,
           "note": "rent/buy"
-        },
-        {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "priority": 14,
-          "note": null
         },
         {
           "id": 3,
@@ -1586,13 +1579,6 @@
           "note": "rent/buy"
         },
         {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "priority": 14,
-          "note": null
-        },
-        {
           "id": 3,
           "name": "Google Play Movies",
           "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
@@ -1679,13 +1665,6 @@
           "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
           "priority": 13,
           "note": "rent/buy"
-        },
-        {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "priority": 14,
-          "note": null
         },
         {
           "id": 3,
@@ -2141,6 +2120,13 @@
       "release_date": "1992-05-22",
       "providers": [
         {
+          "id": 337,
+          "name": "Disney Plus",
+          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "priority": 9,
+          "note": null
+        },
+        {
           "id": 10,
           "name": "Amazon Video",
           "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
@@ -2184,7 +2170,7 @@
         }
       ],
       "runtime": 88,
-      "rating": 5.8,
+      "rating": 5.9,
       "imdb_url": "https://www.imdb.com/title/tt0104187/"
     },
     {
@@ -2309,7 +2295,7 @@
         }
       ],
       "runtime": 175,
-      "rating": 8.5,
+      "rating": 8.4,
       "imdb_url": "https://www.imdb.com/title/tt45368240/"
     },
     {
