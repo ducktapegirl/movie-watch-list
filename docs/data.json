@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:51 UTC",
+  "updated_at": "2026-12-07 14:35 UTC",
   "movies": [
     {
       "title": "Jurassic World",
@@ -545,6 +545,13 @@
       "release_date": "2019-07-24",
       "providers": [
         {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "priority": 3,
+          "note": null
+        },
+        {
           "id": 10,
           "name": "Amazon Video",
           "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
@@ -826,6 +833,13 @@
           "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
           "priority": 42,
           "note": null
+        },
+        {
+          "id": 7,
+          "name": "Fandango At Home",
+          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "priority": 43,
+          "note": "rent/buy"
         }
       ],
       "runtime": 120,
@@ -1731,7 +1745,7 @@
         }
       ],
       "runtime": 93,
-      "rating": 7.9,
+      "rating": 7.8,
       "imdb_url": "https://www.imdb.com/title/tt0048424/"
     },
     {
@@ -2316,7 +2330,7 @@
         }
       ],
       "runtime": 175,
-      "rating": 8.4,
+      "rating": 8.3,
       "imdb_url": "https://www.imdb.com/title/tt45368240/"
     },
     {
@@ -2356,13 +2370,6 @@
           "name": "YouTube",
           "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
           "priority": 27,
-          "note": "rent/buy"
-        },
-        {
-          "id": 7,
-          "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-          "priority": 43,
           "note": "rent/buy"
         }
       ],
@@ -2417,6 +2424,13 @@
           "note": "rent/buy"
         },
         {
+          "id": 538,
+          "name": "Plex",
+          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "priority": 130,
+          "note": null
+        },
+        {
           "id": 1899,
           "name": "HBO Max",
           "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
@@ -2427,6 +2441,86 @@
       "runtime": 83,
       "rating": 6.1,
       "imdb_url": "https://www.imdb.com/title/tt20222166/"
+    },
+    {
+      "title": "Bullettrain",
+      "release_date": null,
+      "providers": [],
+      "runtime": null,
+      "rating": null,
+      "imdb_url": null
+    },
+    {
+      "title": "Spider Man: Across The Spider Verse",
+      "release_date": "2023-05-31",
+      "providers": [
+        {
+          "id": 9,
+          "name": "Amazon Prime Video",
+          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "priority": 7,
+          "note": null
+        },
+        {
+          "id": 337,
+          "name": "Disney Plus",
+          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "priority": 9,
+          "note": null
+        },
+        {
+          "id": 10,
+          "name": "Amazon Video",
+          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "priority": 12,
+          "note": "rent/buy"
+        },
+        {
+          "id": 2,
+          "name": "Apple TV Store",
+          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "priority": 13,
+          "note": "rent/buy"
+        },
+        {
+          "id": 257,
+          "name": "fuboTV",
+          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "priority": 14,
+          "note": null
+        },
+        {
+          "id": 3,
+          "name": "Google Play Movies",
+          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "priority": 26,
+          "note": "rent/buy"
+        },
+        {
+          "id": 192,
+          "name": "YouTube",
+          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "priority": 27,
+          "note": "rent/buy"
+        },
+        {
+          "id": 7,
+          "name": "Fandango At Home",
+          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "priority": 43,
+          "note": "rent/buy"
+        },
+        {
+          "id": 538,
+          "name": "Plex",
+          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "priority": 130,
+          "note": "rent/buy"
+        }
+      ],
+      "runtime": 140,
+      "rating": 8.3,
+      "imdb_url": "https://www.imdb.com/title/tt9362722/"
     }
   ]
 }
