@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:47 UTC",
+  "updated_at": "2026-12-16 15:00 UTC",
   "movies": [
     {
       "title": "Jurassic World",
@@ -2313,13 +2313,6 @@
           "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
           "priority": 43,
           "note": "rent/buy"
-        },
-        {
-          "id": 538,
-          "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-          "priority": 130,
-          "note": "rent/buy"
         }
       ],
       "runtime": 175,
@@ -2375,6 +2368,13 @@
       "release_date": "2025-09-12",
       "providers": [
         {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "priority": 3,
+          "note": null
+        },
+        {
           "id": 10,
           "name": "Amazon Video",
           "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
@@ -2424,8 +2424,8 @@
           "note": null
         }
       ],
-      "runtime": 83,
-      "rating": 6.1,
+      "runtime": 84,
+      "rating": 6.0,
       "imdb_url": "https://www.imdb.com/title/tt20222166/"
     },
     {
