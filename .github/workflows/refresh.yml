@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 4 */3 * *'  # daily at 4am UTC (midnight ET)
+    - cron: '0 4 */10 * *'  # every 10 days at 4am UTC (midnight ET)
   workflow_dispatch:
 
 permissions:
