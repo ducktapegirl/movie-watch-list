@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:17 UTC",
+  "updated_at": "2026-12-28 12:45 UTC",
   "movies": [
     {
       "title": "Jurassic World",
@@ -8,42 +8,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 2528,
           "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "priority": 45,
           "note": null
         }
@@ -59,70 +59,70 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": null
         },
         {
           "id": 1963,
           "name": "Xumo Play",
-          "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png",
+          "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png",
           "priority": 171,
           "note": null
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -138,42 +138,42 @@
         {
           "id": 337,
           "name": "Disney Plus",
-          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "priority": 10,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -189,42 +189,42 @@
         {
           "id": 337,
           "name": "Disney Plus",
-          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "priority": 10,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -240,63 +240,63 @@
         {
           "id": 337,
           "name": "Disney Plus",
-          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "priority": 10,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 257,
           "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "priority": 15,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 2528,
           "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "priority": 45,
           "note": null
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -312,42 +312,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 1899,
           "name": "HBO Max",
-          "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
           "priority": 157,
           "note": null
         }
@@ -363,49 +363,49 @@
         {
           "id": 15,
           "name": "Hulu",
-          "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "priority": 11,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 1899,
           "name": "HBO Max",
-          "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
           "priority": 157,
           "note": null
         }
@@ -421,7 +421,7 @@
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "priority": 2,
           "note": null
         }
@@ -437,28 +437,28 @@
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -474,56 +474,56 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": null
         }
@@ -547,63 +547,63 @@
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "priority": 2,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 257,
           "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "priority": 15,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -619,49 +619,49 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -677,7 +677,7 @@
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "priority": 2,
           "note": null
         }
@@ -693,42 +693,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 257,
           "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "priority": 15,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -744,42 +744,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -795,49 +795,49 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 386,
           "name": "Peacock Premium",
-          "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
           "priority": 23,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -853,28 +853,28 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -890,42 +890,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 1899,
           "name": "HBO Max",
-          "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
           "priority": 157,
           "note": null
         }
@@ -941,56 +941,56 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 300,
           "name": "Pluto TV",
-          "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "priority": 79,
           "note": null
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -1006,42 +1006,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -1057,49 +1057,49 @@
         {
           "id": 350,
           "name": "Apple TV",
-          "logo": "https://image.tmdb.org/t/p/original/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "logo": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
           "priority": 9,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -1115,49 +1115,49 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 2528,
           "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "priority": 45,
           "note": null
         }
@@ -1181,49 +1181,49 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1239,49 +1239,49 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 386,
           "name": "Peacock Premium",
-          "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
           "priority": 23,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 2528,
           "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "priority": 45,
           "note": null
         }
@@ -1297,35 +1297,35 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1341,49 +1341,49 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -1399,63 +1399,63 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -1471,42 +1471,42 @@
         {
           "id": 15,
           "name": "Hulu",
-          "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "priority": 11,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1522,35 +1522,35 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1566,42 +1566,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1617,42 +1617,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 1899,
           "name": "HBO Max",
-          "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
           "priority": 157,
           "note": null
         }
@@ -1668,49 +1668,49 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 257,
           "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "priority": 15,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
@@ -1726,35 +1726,35 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1770,42 +1770,42 @@
         {
           "id": 15,
           "name": "Hulu",
-          "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "priority": 11,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1821,56 +1821,56 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 300,
           "name": "Pluto TV",
-          "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "priority": 79,
           "note": null
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -1886,14 +1886,14 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         }
@@ -1917,42 +1917,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -1966,58 +1966,51 @@
       "release_date": "2025-09-23",
       "providers": [
         {
-          "id": 9,
-          "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "priority": 8,
-          "note": null
-        },
-        {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         },
         {
           "id": 1899,
           "name": "HBO Max",
-          "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
           "priority": 157,
           "note": null
         }
@@ -2033,48 +2026,48 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
       ],
       "runtime": 88,
-      "rating": 7.3,
+      "rating": 7.4,
       "imdb_url": "https://www.imdb.com/title/tt0340377/"
     },
     {
@@ -2084,42 +2077,42 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 2528,
           "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
           "priority": 45,
           "note": null
         }
@@ -2135,35 +2128,35 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -2179,49 +2172,49 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -2237,21 +2230,21 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         }
@@ -2267,34 +2260,34 @@
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
       ],
       "runtime": 175,
-      "rating": 8.3,
+      "rating": 8.2,
       "imdb_url": "https://www.imdb.com/title/tt45368240/"
     },
     {
@@ -2304,35 +2297,35 @@
         {
           "id": 350,
           "name": "Apple TV",
-          "logo": "https://image.tmdb.org/t/p/original/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "logo": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
           "priority": 9,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         }
@@ -2348,63 +2341,63 @@
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "priority": 2,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 207,
           "name": "The Roku Channel",
-          "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png",
+          "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
           "note": null
         },
         {
           "id": 212,
           "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png",
+          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
           "priority": 43,
           "note": null
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": null
         }
@@ -2428,63 +2421,63 @@
         {
           "id": 9,
           "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "priority": 8,
           "note": null
         },
         {
           "id": 337,
           "name": "Disney Plus",
-          "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "priority": 10,
           "note": null
         },
         {
           "id": 10,
           "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "priority": 13,
           "note": "rent/buy"
         },
         {
           "id": 2,
           "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
         },
         {
           "id": 257,
           "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "priority": 15,
           "note": null
         },
         {
           "id": 3,
           "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
           "priority": 27,
           "note": "rent/buy"
         },
         {
           "id": 192,
           "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
         },
         {
           "id": 7,
           "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
           "priority": 44,
           "note": "rent/buy"
         },
         {
           "id": 538,
           "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
           "priority": 131,
           "note": "rent/buy"
         }
@@ -2500,7 +2493,7 @@
         {
           "id": 73,
           "name": "Tubi TV",
-          "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png",
+          "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
           "priority": 349,
           "note": null
         }
