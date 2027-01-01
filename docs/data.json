@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:52 UTC",
+  "updated_at": "2027-01-01 12:05 UTC",
   "movies": [
     {
       "title": "Jurassic World",
@@ -89,13 +89,6 @@
           "name": "The Roku Channel",
           "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png",
           "priority": 36,
-          "note": null
-        },
-        {
-          "id": 212,
-          "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
-          "priority": 43,
           "note": null
         },
         {
@@ -564,13 +557,6 @@
           "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "priority": 14,
           "note": "rent/buy"
-        },
-        {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-          "priority": 15,
-          "note": null
         },
         {
           "id": 3,
@@ -1207,13 +1193,6 @@
           "note": null
         },
         {
-          "id": 212,
-          "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
-          "priority": 43,
-          "note": null
-        },
-        {
           "id": 7,
           "name": "Fandango At Home",
           "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
@@ -1358,13 +1337,6 @@
           "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
           "priority": 28,
           "note": "rent/buy"
-        },
-        {
-          "id": 212,
-          "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
-          "priority": 43,
-          "note": null
         },
         {
           "id": 7,
@@ -1585,13 +1557,6 @@
           "note": "rent/buy"
         },
         {
-          "id": 212,
-          "name": "Hoopla",
-          "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
-          "priority": 43,
-          "note": null
-        },
-        {
           "id": 7,
           "name": "Fandango At Home",
           "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
@@ -1673,13 +1638,6 @@
           "note": "rent/buy"
         },
         {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-          "priority": 15,
-          "note": null
-        },
-        {
           "id": 3,
           "name": "Google Play Movies",
           "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
@@ -1709,7 +1667,7 @@
         }
       ],
       "runtime": 93,
-      "rating": 7.9,
+      "rating": 7.8,
       "imdb_url": "https://www.imdb.com/title/tt0048424/"
     },
     {
@@ -2266,7 +2224,7 @@
         }
       ],
       "runtime": 175,
-      "rating": 8.2,
+      "rating": 8.3,
       "imdb_url": "https://www.imdb.com/title/tt45368240/"
     },
     {
@@ -2387,82 +2345,11 @@
     },
     {
       "title": "Bullettrain",
-      "release_date": "2022-08-03",
-      "providers": [
-        {
-          "id": 9,
-          "name": "Amazon Prime Video",
-          "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
-          "priority": 8,
-          "note": null
-        },
-        {
-          "id": 15,
-          "name": "Hulu",
-          "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
-          "priority": 11,
-          "note": null
-        },
-        {
-          "id": 10,
-          "name": "Amazon Video",
-          "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-          "priority": 13,
-          "note": "rent/buy"
-        },
-        {
-          "id": 2,
-          "name": "Apple TV Store",
-          "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-          "priority": 14,
-          "note": "rent/buy"
-        },
-        {
-          "id": 257,
-          "name": "fuboTV",
-          "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-          "priority": 15,
-          "note": null
-        },
-        {
-          "id": 3,
-          "name": "Google Play Movies",
-          "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-          "priority": 27,
-          "note": "rent/buy"
-        },
-        {
-          "id": 192,
-          "name": "YouTube",
-          "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-          "priority": 28,
-          "note": "rent/buy"
-        },
-        {
-          "id": 7,
-          "name": "Fandango At Home",
-          "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-          "priority": 44,
-          "note": "rent/buy"
-        },
-        {
-          "id": 2528,
-          "name": "YouTube TV",
-          "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
-          "priority": 45,
-          "note": null
-        },
-        {
-          "id": 538,
-          "name": "Plex",
-          "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
-          "priority": 131,
-          "note": "rent/buy"
-        }
-      ],
-      "runtime": 126,
-      "rating": 7.4,
-      "imdb_url": "https://www.imdb.com/title/tt12593682/"
+      "release_date": null,
+      "providers": [],
+      "runtime": null,
+      "rating": null,
+      "imdb_url": null
     },
     {
       "title": "Spider Man: Across The Spider Verse",
